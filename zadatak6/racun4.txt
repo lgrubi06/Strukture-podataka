@@ -1,0 +1,7 @@
+2026-13-45
+Mlijeko, 2, 1.20
+Kruh, 1, 0.95
+Sir, 2, 4.80
+Limun, 4, 0.45
+Cimet, 1, 1.90
+Bijelo vino, 1, 7.90
